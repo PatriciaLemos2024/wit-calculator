@@ -1,0 +1,23 @@
+# Maven / Gradle
+/target/
+build/
+*.class
+*.jar
+*.war
+
+# Spring Boot specific
+spring-boot-devtools.properties
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
